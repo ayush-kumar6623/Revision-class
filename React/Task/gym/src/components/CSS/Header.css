@@ -1,0 +1,64 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    margin: 0;box-sizing: border-box;
+}
+.header-outer {
+    width: 100%;
+height: 60px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    box-sizing: border-box;
+    gap: 30px;
+}
+
+
+.header-text h3 {
+    color:black;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin: 0;
+    cursor: pointer;
+}
+
+
+
+.header-nav ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.header-nav ul li a {
+    text-decoration: none;
+    color:#2A3E57;
+    font-size: 15px;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+
+
+
+.header-btn button {
+    padding: 14px 22px;
+    background-color: #2A3E57;
+    color:white;
+    border: 2px solid #2A3E57;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+

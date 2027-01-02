@@ -1,0 +1,152 @@
+
+
+.home-outer {
+    width: 100%;
+    min-height: 650px;
+    padding: 60px 7%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background-color: #F1F8FF;
+    box-sizing: border-box;
+}
+
+
+
+.home-text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+
+.home-text > span {
+    display: inline-block;
+    color: #0020DE;
+    background-color: #e1f2ff;
+    padding: 10px 18px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+/* Main Heading */
+
+.home-text h3 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #17324d;
+    line-height: 1.2;
+    margin: 5px 0;
+}
+
+.home-text h3 span {
+    color: #0020DE;
+}
+
+/* Description */
+
+.home-text > p {
+    max-width: 550px;
+    font-size: 16px;
+    line-height: 1.8;
+    color: #64748b;
+    margin-top: 18px;
+}
+
+
+.home-btns {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 18px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.home-btns button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* First Button */
+
+.home-btns button:first-child {
+    background-color: #0020DE;
+    color: white;
+    border: 2px solid #0020DE;
+}
+
+
+
+
+.home-btns button:last-child {
+    background-color: white;
+    color: #0878c9;
+    border: 2px solid #0878c9;
+}
+
+
+
+.hero-counter {
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 40px;
+    margin-top: 45px;
+    flex-wrap: wrap;
+}
+
+.counter-patients,
+.counter-doctors,
+.counter-departments {
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+}
+
+.hero-counter h3 {
+    font-size: 30px;
+    font-weight: 700;
+    color: black;
+    margin: 0;
+}
+
+.hero-counter p {
+    font-size: 14px;
+    font-weight: 500;
+    color: #64748b;
+    margin-top: 8px;
+}
+
+
+.home-image {
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.home-image img {
+    width: 100%;
+    max-width: 550px;
+    height: 460px;
+    object-fit: cover;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+}
+

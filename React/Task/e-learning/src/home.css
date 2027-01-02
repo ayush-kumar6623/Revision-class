@@ -1,0 +1,128 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.home-outer {
+    width: 100%;
+    min-height: 650px;
+    padding: 60px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+    background-color: #ffffff;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+
+.home-text {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+}
+
+
+
+.home-heading h3 {
+    font-size: 48px;
+    font-weight: 800;
+    color: #182b56;
+    line-height: 1.2;
+    margin: 5px 0;
+}
+
+
+
+.home-para p {
+    font-size: 15px;
+    color: #949C9F;
+    line-height: 1;
+    margin: 10px 0;
+}
+
+
+.home-para p svg {
+    color: #22b573;
+    font-size: 20px;
+    vertical-align: middle;
+    margin-right: 8px;
+}
+
+
+.home-btns {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.home-btns button {
+    padding: 15px 30px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+.get-started {
+    background-color:#059862 ;
+    color: white;
+    border: none;
+}
+
+
+
+.learn-more {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+}
+
+
+
+
+.home-image {
+    width: 50%;
+    min-height: 500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+}
+
+/* COMMON IMAGE STYLE */
+
+.home-image img {
+    width: 240px;
+    height: 350px;
+    object-fit: cover;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    transition: 0.3s ease;
+}
+
+
+
+.home-image .img1 {
+    border-radius: 45% 55% 60% 40% / 40% 40% 60% 60%;
+    background-color: #dce8ff;
+    transform: translateY(-150px);
+}
+
+/* GIRL IMAGE */
+
+.home-image .img2 {
+    border-radius: 50% 45% 40% 60% / 45% 55% 45% 55%;
+        transform: translateY(50px);
+
+}
+
+
+

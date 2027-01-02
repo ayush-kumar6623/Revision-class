@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "1",
+    "image": "/The_Bachman_Books.jpg",
+    "title": "The Bachman Books",
+    "author": "Stephen King",
+    "price": "150DBT"
+  },
+  {
+    "_id": "2",
+    "image": "/STT.webp",
+    "title": "Stranger Things",
+    "author": "Gwenda Bond",
+    "price": "250DBT"
+  },
+  {
+    "_id": "3",
+    "image": "/MoneyH.webp",
+    "title": "Homey Heist",
+    "author": "The Professor",
+    "price": "180DBT"
+  },
+  {
+    "_id": "4",
+    "image": "/HarryP.webp",
+    "title": "Harry Potter",
+    "author": "J.K. Rowling",
+    "price": "300DBT"
+  },
+  {
+    "_id": "5",
+    "image": "/GOT.webp",
+    "title": "Game Of Throne",
+    "author": "George R. R. Martin",
+    "price": "200DBT"
+  },
+   {
+    "_id": "6",
+    "image": "/MoneyH.webp",
+    "title": "Homey Heist",
+    "author": "The Professor",
+    "price": "180DBT"
+  }
+]

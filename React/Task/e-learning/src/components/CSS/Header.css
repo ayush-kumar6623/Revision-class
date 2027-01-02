@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.header-outer {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    box-sizing: border-box;
+}
+
+/* HEADER LOGO */
+
+.header-text {
+    width: 25%;
+    color: #4CA284;
+}
+.header-text h3{
+    font-size: 22px;
+}
+.header-text span{
+    color: #222222;
+}
+
+/* NAVIGATION */
+
+.header-nav {
+    display: flex;
+    align-items: center;
+}
+
+.header-nav ul {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-nav ul li a {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    text-decoration: none;
+    color: #222222;
+    font-size: 19px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+
+.header-nav ul li a svg {
+    font-size: 17px;
+}
+
+
+.header-btn button {
+    padding: 12px 30px;
+    background-color:#059862;
+    color: #ffffff;
+    border: 2px solid #059862;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+
+

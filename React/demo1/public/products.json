@@ -1,0 +1,73 @@
+[[
+    {
+        "_id": 1,
+        "productName": "Red Rose Bouquet",
+        "Price": "769",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    },
+    {
+        "_id": 2,
+        "productName": "Pink Rose Bouquet",
+        "Price": "899",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    },
+    {
+        "_id": 3,
+        "productName": "White Lily Bouquet",
+        "Price": "999",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": false
+    },
+    {
+        "_id": 4,
+        "productName": "Yellow Sunflower Bouquet",
+        "Price": "699",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    },
+    {
+        "_id": 5,
+        "productName": "Purple Orchid Bouquet",
+        "Price": "1199",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": false
+    },
+    {
+        "_id": 6,
+        "productName": "Tulip Flower Bouquet",
+        "Price": "1099",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    },
+    {
+        "_id": 7,
+        "productName": "Jasmine Flower Bouquet",
+        "Price": "599",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": false
+    },
+    {
+        "_id": 8,
+        "productName": "Mixed Flower Bouquet",
+        "Price": "1299",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    },
+    {
+        "_id": 9,
+        "productName": "Lavender Flower Bouquet",
+        "Price": "849",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": false
+    },
+    {
+        "_id": 10,
+        "productName": "Pink Peony Bouquet",
+        "Price": "1499",
+        "image": "/Images/product-red-rose-bouquet.jpg",
+        "isBestSeller": true
+    }
+]
+]

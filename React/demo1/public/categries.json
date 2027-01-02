@@ -1,0 +1,64 @@
+[
+ 
+    {
+        "_id": 1,
+        "categoryName": "Rose",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/rose-cat"
+    },
+    {
+        "_id": 2,
+        "categoryName": "Tulip",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/tulip-cat"
+    },
+    {
+        "_id": 3,
+        "categoryName": "Lily",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/lily-cat"
+    },
+    {
+        "_id": 4,
+        "categoryName": "Sunflower",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/sunflower-cat"
+    },
+    {
+        "_id": 5,
+        "categoryName": "Orchid",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/orchid-cat"
+    },
+    {
+        "_id": 6,
+        "categoryName": "Jasmine",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/jasmine-cat"
+    },
+    {
+        "_id": 7,
+        "categoryName": "Marigold",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/marigold-cat"
+    },
+    {
+        "_id": 8,
+        "categoryName": "Daisy",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/daisy-cat"
+    },
+    {
+        "_id": 9,
+        "categoryName": "Lavender",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/lavender-cat"
+    },
+    {
+        "_id": 10,
+        "categoryName": "Peony",
+        "image": "/Images/category-roses.jpg",
+        "slug": "/peony-cat"
+    }
+
+]

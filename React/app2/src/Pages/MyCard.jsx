@@ -1,15 +1,16 @@
 import React from 'react'
 
 import './Css/myCard.css'
+import MyButton from '../Component/MyButton'
 
-const MyCard = () => {
+const MyCard = ({tittle,dec,img}) => {
     return (
 
         <>
-            <div className="product-card">
+            {/* <div className="product-card">
                 <div className="product-image">
                     <img
-                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600"
+                        src={img}
                         alt="Headphones"
                     />
                     <span className="discount">20% OFF</span>
@@ -17,8 +18,8 @@ const MyCard = () => {
                
 
                 <div className="product-info">
-                    <h2>Wireless Headphones</h2>
-                    <p>Premium sound with stylish design.</p>
+                    <h2>{tittle}</h2>
+                    <p>{dec}</p>
 
                     <div className="rating"> <span>(120 Reviews)</span></div>
 
@@ -30,7 +31,8 @@ const MyCard = () => {
                         Add to Cart
                     </button>
                 </div>
-            </div>
+            </div> */}
+
 
         </>
 

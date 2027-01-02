@@ -1,34 +1,29 @@
 
 import React, { useState } from "react";
 import "./Login.css";
-import { useNavigate } from "react-router-dom";
-
+import { useNavigate } from "react-rouer-dom";
 function Login() {
   const [showPassword, setShowPassword] = useState(false);
-  const [email,setEmail]=useState('')
-  const [password,setPassword]=useState('')
-
-  const navigate=useNavigate()
-
-  let RealEmail='ayush@gmail.com'
-  let RealPass='1234'
-
-
+  const [email, setEmail] = useState('')
+  const [password, setPassword] = useState('')
+  const navigate = useNavigate()
+  let RealEmail = 'ayush@gmail.com'
+  let RealPass = '1234'
 
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    if(email==RealEmail && password==RealPass){
-        localStorage.setItem('email',email)
-        alert('login Successfull')
-        navigate('/')
-    }else{
-        alert('wrong user')
+    if (email == RealEmail && password == RealPass) {
+      localStorage.setItem('email', email)
+      alert('login Successfull')
+      navigate('/')
+    } else {
+      alert('wrong user')
 
     }
-    
-    
-    
+
+
+
   };
 
   return (
@@ -48,7 +43,7 @@ function Login() {
               type="email"
               placeholder="Enter your email"
               required
-                onChange={(e)=>setEmail(e.target.value)}
+              onChange={(e) => setEmail(e.target.value)}
             />
           </div>
 
@@ -60,7 +55,7 @@ function Login() {
                 type={showPassword ? "text" : "password"}
                 placeholder="Enter your password"
                 required
-                onChange={(e)=>setPassword(e.target.value)}
+                onChange={(e) => setPassword(e.target.value)}
               />
 
               <span

@@ -14,18 +14,18 @@ const Header = () => {
         </div>
 
         <div className="header-menu">
-          {/* <ul>
-            <li><NavLink to="/">Home</NavLink></li>
-            <li><NavLink to="/about">About</NavLink></li>
-            <li><NavLink to="/contact">Contact</NavLink></li>
-            <li><NavLink to="/products">Products</NavLink></li>
-          </ul> */}
           <ul>
+            <li><NavLink className={({isActive})=>isActive?'navLink active':'navLink'}  to="/">Home</NavLink></li>
+            <li><NavLink className={({isActive})=>isActive?'navLink active':'navLink'} to="/about">About</NavLink></li>
+            <li><NavLink className={({isActive})=>isActive?'navLink active':'navLink'} to="/contact">Contact</NavLink></li>
+            <li><NavLink className={({isActive})=>isActive?'navLink active':'navLink'} to="/products">Products</NavLink></li>
+          </ul>
+          {/* <ul>
             <li><Link to="/">Home</Link></li>
             <li><Link to="/about">About</Link></li>
             <li><Link to="/contact">Contact</Link></li>
             <li><Link to="/products">Products</Link></li>
-          </ul>
+          </ul> */}
         </div>
 
         <div className="header-buttons">

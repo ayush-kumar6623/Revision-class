@@ -34,7 +34,9 @@
   gap: 25px;
   list-style: none;
 }
-
+.navLink.active {
+  color:red;
+}
 .header-menu ul li a {
   text-decoration: none;
   color:white;
@@ -58,7 +60,6 @@
 }
 
 .login-btn ,
-
 .signup-btn {
   color: white;
   background-color: #2563eb;
